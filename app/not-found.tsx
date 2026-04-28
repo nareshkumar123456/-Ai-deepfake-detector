@@ -21,31 +21,31 @@ export default function NotFound() {
         </p>
 
         <div className="flex gap-4 justify-center flex-wrap">
-          <Link href="/" className="btn-primary flex items-center gap-2">
+          <Link href="/" className="px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-xl font-bold flex items-center gap-2 transition-colors">
             <ArrowLeft size={20} /> Back to Home
           </Link>
-          <Link href="/detection/realtime" className="btn-outline flex items-center gap-2">
+          <Link href="/detection/upload" className="px-6 py-3 bg-slate-800 hover:bg-slate-700 rounded-xl font-bold flex items-center gap-2 transition-colors border border-slate-700">
             Start Detection
           </Link>
         </div>
 
         {/* Suggestion Links */}
         <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto">
-          <Link href="/" className="card p-4 text-center hover:border-primary transition-colors">
+          <Link href="/" className="bg-slate-900/40 border border-slate-800 p-4 rounded-xl text-center hover:border-indigo-500 transition-colors">
             <p className="text-white font-semibold">Home</p>
-            <p className="text-white/60 text-sm">Go to homepage</p>
+            <p className="text-slate-400 text-sm">Go to homepage</p>
           </Link>
-          <Link href="/detection/realtime" className="card p-4 text-center hover:border-primary transition-colors">
-            <p className="text-white font-semibold">Real-Time</p>
-            <p className="text-white/60 text-sm">Live detection</p>
-          </Link>
-          <Link href="/detection/upload" className="card p-4 text-center hover:border-primary transition-colors">
+          <Link href="/detection/upload" className="bg-slate-900/40 border border-slate-800 p-4 rounded-xl text-center hover:border-indigo-500 transition-colors">
             <p className="text-white font-semibold">Upload</p>
-            <p className="text-white/60 text-sm">File analysis</p>
+            <p className="text-slate-400 text-sm">File analysis</p>
           </Link>
-          <Link href="/statistics" className="card p-4 text-center hover:border-primary transition-colors">
+          <Link href="/detection/history" className="bg-slate-900/40 border border-slate-800 p-4 rounded-xl text-center hover:border-indigo-500 transition-colors">
+            <p className="text-white font-semibold">History</p>
+            <p className="text-slate-400 text-sm">View past results</p>
+          </Link>
+          <Link href="/statistics" className="bg-slate-900/40 border border-slate-800 p-4 rounded-xl text-center hover:border-indigo-500 transition-colors">
             <p className="text-white font-semibold">Statistics</p>
-            <p className="text-white/60 text-sm">View analytics</p>
+            <p className="text-slate-400 text-sm">View analytics</p>
           </Link>
         </div>
 

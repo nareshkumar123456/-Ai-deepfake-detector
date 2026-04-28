@@ -108,7 +108,7 @@ export default function Footer() {
             &copy; {currentYear} AI DeepFake Detector. All rights reserved.
           </p>
           <div className="flex items-center gap-2 text-white/60 text-sm">
-            Made with <Heart size={16} className="text-secondary" /> by the AI Team
+            Made with <Heart size={16} className="text-secondary" /> by the AJ dev Team
           </div>
         </div>
       </div>

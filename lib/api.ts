@@ -27,10 +27,10 @@ apiClient.interceptors.response.use(
   (response) => response,
   (error: AxiosError) => {
     if (error.response?.status === 401) {
-      // Token expired or invalid
+      // Token expired or invalid — clear token and send user home
       if (typeof window !== 'undefined') {
         localStorage.removeItem('token');
-        window.location.href = '/(auth)/login';
+        window.location.href = '/';
       }
     }
     return Promise.reject(error);

@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <DemoAuth />
         <main className="min-h-screen pt-24">{children}</main>
         <Footer />
-        <Chatbot />
+        {/* <Chatbot /> */}
       </body>
     </html>
   );

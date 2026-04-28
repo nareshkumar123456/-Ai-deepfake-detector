@@ -1,22 +1,14 @@
- 'use client';
+'use client';
 
- import { useEffect, useState } from 'react';
-
- export default function TokenStatus() {
-   const [token, setToken] = useState<string | null>(null);
-
-   useEffect(() => {
-     if (typeof window === 'undefined') return;
-     setToken(localStorage.getItem('token'));
-
-     const handler = () => setToken(localStorage.getItem('token'));
-     window.addEventListener('storage', handler);
-     return () => window.removeEventListener('storage', handler);
-   }, []);
-
-   if (!token) {
-     return <a href="/(auth)/login" className="btn-outline px-4 py-2">Login</a>;
-   }
-
-   return <span className="text-green-300">Demo Auth</span>;
- }
+export default function TokenStatus() {
+  const tokens = 850;
+  return (
+    <div className="flex items-center gap-2">
+      <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
+      <span className="font-mono font-bold text-white">{tokens}</span>
+      <span className="text-[10px] uppercase tracking-tighter text-slate-500">
+        Credits
+      </span>
+    </div>
+  );
+}
